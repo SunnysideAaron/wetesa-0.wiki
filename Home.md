@@ -6,6 +6,35 @@ This wiki is about Wetesa the idea. For documentation on Wetesa-0 See the [readm
 
 The idea is fairly simple. Create a separate repository that contains the complete technology stack for a project with just enough code to demonstrate it all working together. Do include architecture. Do include decision records. Don't include the projects business logic.
 
+## Wetesa Principals
+
+- Fully Working Code
+  - Code snippets aren't good enough.
+- Decision Records
+- Complete tech stack with all dependencies.
+- Code should demonstrate how to use dependency
+  - Simply importing a dependency isn't enough.
+- Decision record on why a dependency is added. 
+
+## Why Wetesa?
+
+- Clearly documents and demonstrates the technology stack without the overhead of a massive code base. Making learning easier.
+- Test and discuss new dependencies easier.
+- Sharing and discussing how dependencies work together.
+- Testing and demonstration of difficult bugs. For those very radically special bugs that can be reproduced but you don't know how to fix yourself. :-)
+- A project can be closed source but your tech stack open source. Having a Wetesa would allow collaboration, demonstration, or help on bugs without giving away the special sauce recipe.
+- Easy tech stack reuse.
+- AI. Having working examples to point AI at can simplify things. If your wetesa is open source but the project is closed source this might allow a team to use AIs that they otherwise couldn't.
+- I'm sure there are many other uses!
+
+## Known Wetesas
+
+this could be a db some day.
+- 
+
 ## Similar ideas
 
-To be honest I keep thinking someone somewhere in the world must have already had this idea. So far I haven't found it. There are plenty of similar and adjacent ideas but I don't haven't found the whole thing baked together yet. If someone knows more please tune me in.
+- [Stackshare](https://stackshare.io/)
+- LAMP stack
+
+To be honest I keep thinking someone somewhere in the world must have already had this idea. So far I haven't found it. There are plenty of similar and adjacent ideas but I haven't found the whole thing baked together yet. If someone knows more please tune me in.
