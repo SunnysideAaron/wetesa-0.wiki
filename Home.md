@@ -29,7 +29,7 @@ The idea is fairly simple. Create a separate repository that contains the comple
 
 ## Known Wetesas
 
-It would be cool if this was a database someday. Something like docker hub. For today feel free to add your project here and create a Discussion for it.
+It would be cool if this was a database someday. Something like docker hub. For today, feel free to add your project here and create a Discussion for it.
 
 - [Wetesa-0](https://github.com/SunnysideAaron/wetesa-0)
   - The very first Wetesa!
