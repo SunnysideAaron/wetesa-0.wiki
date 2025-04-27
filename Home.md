@@ -1,4 +1,4 @@
-This wiki is about Wetesa the idea. For documentation on Wetesa-0 See the [readme.md](https://github.com/SunnysideAaron/wetesa-0/blob/main/README.md) and [docs folder](https://github.com/SunnysideAaron/wetesa-0/tree/main/docs).
+This wiki is about Wetesa the idea. For documentation on Wetesa-0 see the [readme.md](https://github.com/SunnysideAaron/wetesa-0/blob/main/README.md) and [docs folder](https://github.com/SunnysideAaron/wetesa-0/tree/main/docs).
 
 # Wetesa
 
