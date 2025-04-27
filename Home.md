@@ -40,4 +40,4 @@ It would be cool if this was a database someday. Something like docker hub. For 
 - [Stackshare](https://stackshare.io/)
 - LAMP stack
 
-To be honest I keep thinking someone somewhere in the world must have already had this idea. So far I haven't found it. There are plenty of similar and adjacent ideas but I haven't found the whole thing baked together yet. If someone knows more please tune me in.
+To be honest I keep thinking someone somewhere in the world must have already had this idea. So far I haven't found it. There are plenty of similar and adjacent ideas but I haven't found the whole thing baked together yet. If someone knows of this idea in use please tune me in.
