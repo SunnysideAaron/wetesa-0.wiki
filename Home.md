@@ -24,7 +24,7 @@ The idea is fairly simple. Create a separate repository that contains the comple
 - Sharing and discussing how dependencies work together.
 - Testing and demonstration of difficult bugs. For those very radically special bugs that can be reproduced but you don't know how to fix yourself. :-)
 - A project can be closed source but your tech stack open source. Having a Wetesa would allow collaboration, demonstration, or help on bugs without giving away the special sauce recipe.
-- AI. Having working examples to point AI at can simplify things. If your wetesa is open source but the project is closed source this might allow a team to use AIs that they otherwise couldn't.
+- AI. Having working examples to point AI at can simplify things. If your Wetesa is open source but the project is closed source this might allow a team to use AIs that they otherwise couldn't.
 - I'm sure there are many other uses!
 
 ## Known Wetesas
