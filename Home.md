@@ -12,9 +12,9 @@ The idea is fairly simple. Create a separate repository that contains the comple
   - Code snippets aren't good enough.
 - Decision Records
 - Complete tech stack with all dependencies.
-- Code should demonstrate how to use dependency
-  - Simply importing a dependency isn't enough.
-- Decision record on why a dependency is added. 
+  - Code should demonstrate how to use dependency
+    - Simply importing a dependency isn't enough.
+  - Decision record on why a dependency is added. 
 
 ## Why Wetesa?
 
@@ -29,8 +29,11 @@ The idea is fairly simple. Create a separate repository that contains the comple
 
 ## Known Wetesas
 
-this could be a db some day.
-- 
+It would be cool if this was a database someday. Something like docker hub. For today feel free to add your project here and create a Discussion for it.
+
+- [Wetesa-0](https://github.com/SunnysideAaron/wetesa-0)
+  - The very first Wetesa!
+  - Go, PostgreSQL, pgx
 
 ## Similar ideas
 
