@@ -4,6 +4,12 @@ This wiki is about Wetesa the idea. For documentation on Wetesa-0 see the [readm
 
 2024-04-28 OK. First pitch didn't work. Didn't quite communicate the idea well enough. I got to re write this. But not today....
 
+more complex the tech stack and architecture the more necessary.
+maintain in parallel with project as documetation, traiing, testing upgrades / new libraries
+
+
+
+
 **W**orking **E**xample **Te**chnology **S**t**a**ck
 
 The idea is fairly simple. Create a separate repository that contains the complete technology stack for a project with just enough code to demonstrate it all working together. Do include architecture. Do include [decision records](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions). Don't include the projects business logic.
