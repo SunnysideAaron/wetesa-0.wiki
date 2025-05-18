@@ -1,5 +1,3 @@
-# Wetesa Principals
-
 - Fully Working Code
   - Code snippets aren't good enough.
 - Decision Records
