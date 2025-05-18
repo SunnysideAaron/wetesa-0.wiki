@@ -53,13 +53,6 @@ The concepts are fairly simple. Individually none of the ideas are original. It 
 
 
 
-
-
-
-
-
-The idea is fairly simple. Create a separate repository that contains the complete technology stack for a project with just enough code to demonstrate it all working together. Do include architecture. Do include [decision records](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions). Don't include the projects business logic.
-
 ## Wetesa Principals
 
 - Fully Working Code
