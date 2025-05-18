@@ -44,30 +44,3 @@ The more complex a project, the more useful a Wetesa becomes to the team.
 ## Nothing new under the sun
 
 The concepts are fairly simple. Individually none of the ideas are original. It is the combination of the different practices that make creating a Wetesa for a project a new idea. To be honest I keep thinking someone must have already had this idea.  While there are plenty of similar and adjacent ideas I haven't found all of these ideas used together and given a name yet. If someone knows where these ideas are all used together, please let me know as I would like to start contributing my own work to those communities.
-
-
-
-
-
-
-
-
-
-## Wetesa Principals
-
-- Fully Working Code
-  - Code snippets aren't good enough.
-- Decision Records
-- Complete tech stack with all dependencies.
-  - Code should demonstrate how to use dependency
-    - Simply importing a dependency isn't enough.
-  - Decision record on why a dependency is added. 
-- Architecture decisions demonstrated.
-
-## Known Wetesas
-
-It would be cool if this was a database someday. Something like docker hub. For today, feel free to add your project here and create a [Discussion](https://github.com/SunnysideAaron/wetesa-0/discussions/categories/other-wetesas) for it.
-
-- [Wetesa-0](https://github.com/SunnysideAaron/wetesa-0)
-  - The very first Wetesa!
-  - Go, PostgreSQL, pgx
